@@ -28,6 +28,9 @@ jobs:
           curl -fL 'https://advanaxavier.my.canva.site/_assets/media/38a4d177ed10fc3d0499c1c01d988cc7.png' -o assets/planejamento-matrimonial.png
           curl -fL 'https://advanaxavier.my.canva.site/_assets/media/351558fe4c3bf5efe6a0c8002e10f9b7.png' -o assets/direito-familia.png
           curl -fL 'https://advanaxavier.my.canva.site/_assets/media/3252918f00ac386770d2ab80c3d885bb.png' -o assets/atendimento.png
+          curl -fL 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1600&q=90' -o assets/direito-familia-foto.jpg
+          curl -fL 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=90' -o assets/planejamento-matrimonial-foto.jpg
+          curl -fL 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=90' -o assets/direito-civil-foto.jpg
           sed -i 's#https://advanaxavier.my.canva.site/_assets/media/baf19f8fb37733ba1977dd24bc1a1b06.png#assets/marca-ana.png#g; s#https://advanaxavier.my.canva.site/_assets/media/361f3cf67aa6e093cbad5a2c3c106b71.png#assets/retrato-ana.png#g; s#https://advanaxavier.my.canva.site/_assets/media/2d7e266a285bd9bec0ef7fa7d0b44522.png#assets/direito-civil.png#g; s#https://advanaxavier.my.canva.site/_assets/media/38a4d177ed10fc3d0499c1c01d988cc7.png#assets/planejamento-matrimonial.png#g; s#https://advanaxavier.my.canva.site/_assets/media/351558fe4c3bf5efe6a0c8002e10f9b7.png#assets/direito-familia.png#g; s#https://advanaxavier.my.canva.site/_assets/media/3252918f00ac386770d2ab80c3d885bb.png#assets/atendimento.png#g' *.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
